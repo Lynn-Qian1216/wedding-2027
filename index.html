@@ -17,6 +17,14 @@
     button:active { transform: translateY(1px); }
     #message { margin: 16px 0 0; font-size: 1rem; line-height: 1.7; }
     #message:empty { display: none; }
+    .scroll-guide { position: fixed; z-index: 2; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 12px 22px; border: 1px solid #ffdf8580; border-radius: 999px; background: #850000ed; color: #ffe6a5; text-decoration: none; font-size: 1rem; box-shadow: 0 4px 20px #60000060; white-space: nowrap; }
+    .scroll-guide[hidden] { display: none; }
+    .scroll-guide:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    .scroll-guide-icon { display: flex; flex-direction: column; padding-bottom: 5px; animation: guide-bounce 1.6s ease-in-out infinite; }
+    .scroll-guide-icon::before, .scroll-guide-icon::after { content: ''; width: 9px; height: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); }
+    .scroll-guide-icon::after { margin-top: -3px; }
+    @keyframes guide-bounce { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(4px); } }
+    @media (prefers-reduced-motion: reduce) { .scroll-guide-icon { animation: none; } }
   </style>
 </head>
 <body>
@@ -27,6 +35,11 @@
       <p id="message" role="status" aria-live="polite"></p>
     </div>
   </main>
+  <a class="scroll-guide" id="scroll-guide" href="#red-packet" hidden>
+    <span>下滑领红包</span>
+    <span class="scroll-guide-icon" aria-hidden="true"></span>
+  </a>
+  <script src="scroll-guide.js"></script>
   <script src="red-packet.js"></script>
 </body>
 </html>
