@@ -6,7 +6,7 @@
 
 ## 红包入口
 
-测试完成，已恢复 2027-01-01 午宴与晚宴两个正式时段。`schedule.js` 的 `temporaryOpening` 为 `null`，没有独立的 preview 参数绕过入口。
+用户要求再次测试，正式链接当前临时立即开放。测试成功后将 `schedule.js` 的 `temporaryOpening` 恢复为 `null`，恢复首页的 2027-01-01 午宴与晚宴两个正式时段文案，并更新两页的 schedule 脚本版本号。没有独立的 preview 参数绕过入口。
 
 正式使用 Cloudflare Pages：https://wedding-2027-lynn.pages.dev/ 。项目名 `wedding-2027-lynn`，使用 Direct Upload；修改后需要在 Cloudflare 控制台上传新部署包，GitHub 推送不会自动更新 Cloudflare。GitHub Pages 保留作备用。
 
