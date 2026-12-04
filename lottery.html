@@ -10,15 +10,7 @@
     * { box-sizing: border-box; }
     body { margin: 0; background: #a82e1a; color: #ffe6a5; font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif; }
     main { max-width: 540px; margin: 0 auto; padding-bottom: calc(24px + env(safe-area-inset-bottom)); text-align: center; }
-    .instructions { padding: 20px 20px 0; }
-    h1 { font-size: 1.25rem; margin: 0 0 12px; }
-    p { font-size: 1rem; line-height: 1.8; }
-    .schedule { font-size: .875rem; }
-    .schedule strong { font-size: 1rem; }
-    .venues { margin: 24px 0 0; padding-top: 20px; border-top: 1px solid #ffdf8540; }
-    .venues p { margin: 0; font-size: .875rem; }
-    .venues p + p { margin-top: 16px; }
-    .venues strong { font-size: 1rem; }
+    #status { padding: 20px; font-size: 1rem; line-height: 1.8; }
     img { display: block; width: 100%; height: auto; }
     [hidden] { display: none !important; }
     a { display: inline-block; margin-top: 16px; padding: 12px 24px; color: #ffe6a5; font-size: 1rem; }
@@ -27,20 +19,11 @@
 </head>
 <body>
   <main>
-    <div class="instructions">
-      <h1>沾沾喜气 · 领取红包</h1>
-      <p id="status" role="status" aria-live="polite"></p>
-      <p id="scan-tip" hidden>在微信中长按下方图片，识别小程序码参与抽奖。<br>若无法识别，可保存图片后使用微信扫一扫从相册识别。</p>
-      <p class="schedule"><strong>抽奖开放时间（临时测试）</strong><br>2026 年 12 月 4 日 · 北京时间 17:50 起</p>
-      <div class="venues" aria-label="宴席地点">
-        <p><strong>午宴地点：西湖楼外楼（孤山路总店）</strong></p>
-        <p><strong>晚宴地点：万景村家宴中心</strong></p>
-      </div>
-    </div>
+    <p id="status" role="status" aria-live="polite" hidden></p>
     <img id="lottery-poster" data-src="assets/lottery-invitation.jpg" width="1080" height="1600" alt="鸭梨发起的666元红包抽奖，长按识别图片中的小程序码参与" hidden>
     <a href="./">返回婚礼海报</a>
   </main>
   <script src="schedule.js?v=20261204-1750"></script>
-  <script src="lottery.js?v=20261204-1750"></script>
+  <script src="lottery.js?v=20261204-simple"></script>
 </body>
 </html>
