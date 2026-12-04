@@ -6,7 +6,9 @@
 
 ## 红包入口
 
-临时测试：正式网页入口已临时改为北京时间 2026-12-04 17:50 起开放，等待用户确认测试成功后恢复。恢复时将 `schedule.js` 的 `temporaryOpening` 设为 `null`，恢复两页正式时段文案，并更新脚本版本号。没有独立的 preview 参数绕过入口。
+测试完成，已恢复 2027-01-01 午宴与晚宴两个正式时段。`schedule.js` 的 `temporaryOpening` 为 `null`，没有独立的 preview 参数绕过入口。
+
+正式使用 Cloudflare Pages：https://wedding-2027-lynn.pages.dev/ 。项目名 `wedding-2027-lynn`，使用 Direct Upload；修改后需要在 Cloudflare 控制台上传新部署包，GitHub 推送不会自动更新 Cloudflare。GitHub Pages 保留作备用。
 
 开放时点击按钮进入 `lottery.html`，显示提供的原始抽奖图片，访客在微信中长按识别小程序码。抽奖金额为 666 元，随机金额、100% 中奖、每人一次等规则由抽奖平台执行，本网页不负责发款。
 

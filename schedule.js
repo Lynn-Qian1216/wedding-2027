@@ -1,7 +1,7 @@
 // 所有时间均明确使用北京时间（UTC+8），不依赖访客所在时区。
 globalThis.WeddingSchedule = (() => {
   // 临时测试结束后设为 null，并恢复页面上的正式开放时间文案。
-  const temporaryOpening = Date.parse('2026-12-04T17:50:00+08:00');
+  const temporaryOpening = null;
   const sessions = [
     { start: Date.parse('2027-01-01T11:58:00+08:00'), end: Date.parse('2027-01-01T14:58:00+08:00'), label: '午宴', hours: '11:58–14:58' },
     { start: Date.parse('2027-01-01T17:58:00+08:00'), end: Date.parse('2027-01-01T21:58:00+08:00'), label: '晚宴', hours: '17:58–21:58' },
