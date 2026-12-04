@@ -15,6 +15,13 @@
     [hidden] { display: none !important; }
     a { display: inline-block; margin-top: 16px; padding: 12px 24px; color: #ffe6a5; font-size: 1rem; }
     a:focus-visible { outline: 2px solid #ffe6a5; outline-offset: 2px; }
+    dialog { width: min(360px, calc(100% - 48px)); padding: 28px 24px 24px; border: 1px solid #f5cf7f; border-radius: 20px; background: #fff0c8; color: #8b160d; text-align: center; box-shadow: 0 16px 60px #38090060; }
+    dialog::backdrop { background: #240800b3; }
+    dialog h1 { margin: 0 0 16px; font-size: 1.25rem; }
+    dialog p { margin: 0 0 24px; font-size: 1.125rem; line-height: 1.9; }
+    dialog strong { color: #b51f13; }
+    dialog button { width: 100%; min-height: 48px; border: 0; border-radius: 999px; background: #ac1d11; color: #fff0c8; font: 700 1rem/1.5 system-ui, sans-serif; cursor: pointer; }
+    dialog button:focus-visible { outline: 3px solid #ac1d11; outline-offset: 4px; }
   </style>
 </head>
 <body>
@@ -23,7 +30,12 @@
     <img id="lottery-poster" data-src="assets/lottery-original.jpg" width="1080" height="1600" alt="鸭梨发起的666元红包抽奖，长按识别图片中的小程序码参与" hidden>
     <a href="./">返回婚礼海报</a>
   </main>
+  <dialog id="claim-reminder" aria-labelledby="reminder-title" aria-describedby="reminder-text">
+    <h1 id="reminder-title">领红包小提醒</h1>
+    <p id="reminder-text">点抽奖后，一定要点<br><strong>“立即领取”</strong><br>才会到账哦～</p>
+    <button id="confirm-reminder" type="button" autofocus>我知道了</button>
+  </dialog>
   <script src="schedule.js?v=20261204-retest"></script>
-  <script src="lottery.js?v=20261204-simple"></script>
+  <script src="lottery.js?v=20261204-reminder"></script>
 </body>
 </html>
