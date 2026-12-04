@@ -18,6 +18,11 @@
     #message { margin: 16px 0 0; font-size: 1rem; line-height: 1.7; }
     #message:empty { display: none; }
     .schedule { margin: 16px 0 0; font-size: .875rem; line-height: 1.8; }
+    .schedule strong { font-size: 1rem; }
+    .venues { margin-top: 24px; padding-top: 20px; border-top: 1px solid #ffdf8540; font-size: .875rem; line-height: 1.8; }
+    .venues p { margin: 0; }
+    .venues p + p { margin-top: 16px; }
+    .venues strong { font-size: 1rem; }
     .scroll-guide { position: fixed; z-index: 2; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 12px 22px; border: 1px solid #ffdf8580; border-radius: 999px; background: #850000ed; color: #ffe6a5; text-decoration: none; font-size: 1rem; box-shadow: 0 4px 20px #60000060; white-space: nowrap; }
     .scroll-guide[hidden] { display: none; }
     .scroll-guide:focus-visible { outline: 3px solid white; outline-offset: 4px; }
@@ -33,8 +38,12 @@
     <img class="poster" src="assets/wedding-poster.png" width="941" height="1671" alt="高航与钱艺琳婚礼欢迎海报，婚礼日期2027年1月1日，感谢您来见证我们的幸福">
     <div class="action">
       <button id="red-packet" type="button">领取红包</button>
-      <p class="schedule">2027 年 1 月 1 日 · 北京时间<br>午宴 11:58–14:58 · 晚宴 17:58–21:58</p>
+      <p class="schedule"><strong>抽奖开放时间</strong><br>2027 年 1 月 1 日 · 北京时间<br>午宴抽奖：11:58–14:58<br>晚宴抽奖：17:58–21:58</p>
       <p id="message" role="status" aria-live="polite"></p>
+      <div class="venues" aria-label="宴席地点">
+        <p><strong>午宴地点：西湖楼外楼（孤山路总店）</strong><br>浙江省杭州市西湖区孤山路 30 号</p>
+        <p><strong>晚宴地点：万景村家宴中心</strong></p>
+      </div>
     </div>
   </main>
   <a class="scroll-guide" id="scroll-guide" href="#red-packet" hidden>
