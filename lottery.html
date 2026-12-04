@@ -12,6 +12,8 @@
     main { max-width: 540px; margin: 0 auto; padding-bottom: calc(24px + env(safe-area-inset-bottom)); text-align: center; }
     #status { padding: 20px; font-size: 1rem; line-height: 1.8; }
     img { display: block; width: 100%; height: auto; }
+    #preview-tip { margin: 16px 20px 0; font-size: .875rem; line-height: 1.7; }
+    #lottery-poster { cursor: zoom-in; }
     [hidden] { display: none !important; }
     a { display: inline-block; margin-top: 16px; padding: 12px 24px; color: #ffe6a5; font-size: 1rem; }
     a:focus-visible { outline: 2px solid #ffe6a5; outline-offset: 2px; }
@@ -28,6 +30,7 @@
   <main>
     <p id="status" role="status" aria-live="polite" hidden></p>
     <img id="lottery-poster" data-src="assets/lottery-updated.jpg" width="1080" height="1600" alt="鸭梨发起的666元红包抽奖，长按识别图片中的小程序码参与" hidden>
+    <p id="preview-tip" hidden>轻点图片打开大图，再长按识别。<br>仍无法识别时，可保存图片后用微信扫一扫从相册识别。</p>
     <a href="./">返回婚礼海报</a>
   </main>
   <dialog id="claim-reminder" aria-labelledby="reminder-title" aria-describedby="reminder-text">
@@ -36,6 +39,6 @@
     <button id="confirm-reminder" type="button" autofocus>我知道了</button>
   </dialog>
   <script src="schedule.js?v=20261204-retest"></script>
-  <script src="lottery.js?v=20261204-reminder"></script>
+  <script src="lottery.js?v=20261204-preview-image"></script>
 </body>
 </html>
